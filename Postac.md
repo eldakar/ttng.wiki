@@ -28,7 +28,10 @@
 * auto - po kazdej probie zasloniecia (uzywajac macr lub aliasow), wykonuje sie komenda `przestan zaslaniac`
 * off - nic sie nie dzieje
 
-## Inne
+## Zbieranie
+`/conf LootManagerLoot <lista przedmiotow po przecinku` - lista rzeczy, ktore bedziemy zbierac np: kamienie,klucze,monety
+
+## Klient
 `/conf LogManagerLogging (yes|no)` - loguje sesje do katalogu `bundles/ConfigManager/Profiles/Logs/`
 
 `/conf TTConfigCommandEcho (on|off)` - wyswietla komendy wyslane do arki
