@@ -51,6 +51,7 @@
 
 ## Konfiguracja w grze
 `/conf <kod_klawisza> <alias>`
+
 Kody klawiszy znajduja sie ponizej. Alias to dowolny alias w grze, lub alias systemowy.
 
 ```MacF1
