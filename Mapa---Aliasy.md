@@ -34,3 +34,12 @@ ruch co 1 sekunde, dla lokacji oddalonych od 10 do 50 krokow
 ruch co 0.5 sekundy, dla lokacji oddalonych nie wiecej niz 10 krokow
 ```
 
+`/mark as <terrain>` - oznacza dana lokacje jako **terrain**. Niektore z wartosci, maja dodatkowe wlasciwosci.
+```
+post - poczta, kolor
+food - karczma, kolor, **event** na siadanie/ wybieranie siedzenia
+water - fontanna, kolor, **event** na picie do syta
+vendor - sklep, kolor, terrain
+checkpoint - drogowskaz _DEPRECATED_, kolor
+
+
