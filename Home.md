@@ -9,6 +9,6 @@ Welcome to the ttng wiki!
 
 ## Aliasy
 * [Postac](https://github.com/eldakar/ttng/wiki/PostacAliasy)
-* [Walka](https://github.com/eldakar/ttng/wiki/WalkaAliasy)
+* [Walka](https://github.com/eldakar/ttng/wiki/Walka - Aliasy)
 * [Baza Postaci](https://github.com/eldakar/ttng/wiki/BazaAliasy)
 * [Mapa](https://github.com/eldakar/ttng/wiki/MapaAliasy)
