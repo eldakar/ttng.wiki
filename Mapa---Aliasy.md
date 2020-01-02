@@ -125,4 +125,5 @@ graveyard - cmentarz, kolor, terrain
 ```
 [ ]---------[ ]
 ```
+`/map spe <kierunek>` - koloruje polaczenie w *kierunku* na czerwono
 
