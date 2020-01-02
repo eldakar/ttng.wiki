@@ -1,5 +1,5 @@
 # Ustawienia
-## Zawod, gildia i bron
+## Zawod i gildia
 `/conf CharacterClassProfession (wks|kg|ks|sc)`
 
 `/conf CharacterClassGuild (wks|kg|ks|sc)`
@@ -15,3 +15,20 @@
 
 ## Walka
 `/conf CombatMacrosConfigAttackCommand komenda_zabij`
+
+`/conf CombatMacrosConfigAttackFlags zestaw_ustawien` - przyjmuje jedna lub wiecej z ponizszych wartosci
+* z - zabij
+* w - wskaz
+* r - rozkaz
+* d - khpiesn (kult Khaine'a)
+* u - drwskaz (plyta druchii)
+* k - ksznienawidz (korsarz)
+
+`/conf CombatMacrosConfigShieldDown opcja`
+* auto - po kazdej probie zasloniecia (uzywajac macr lub aliasow), wykonuje sie komenda `przestan zaslaniac`
+* off - nic sie nie dzieje
+
+## Inne
+`/conf LogManagerLogging (yes|no)` - loguje sesje do katalogu `bundles/ConfigManager/Profiles/Logs/`
+
+`/conf TTConfigCommandEcho (on|off)` - wyswietla komendy wyslane do arki
