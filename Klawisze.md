@@ -19,7 +19,7 @@
 
 > przeciwnik
 
-* `_sugerowanaobrona` - zaslanna wedlug ponizszej kolejnosci. **Komenda uzywa ustawien postaci!**
+* `_sugerowanaobrona_` - zaslanna wedlug ponizszej kolejnosci. **Komenda uzywa ustawien postaci!**
 > cel obrony
 
 > najbardziej poraniony
