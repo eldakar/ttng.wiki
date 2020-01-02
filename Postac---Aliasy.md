@@ -6,9 +6,9 @@
 ## Plecak i sakiewka
 `wy` - zajrzyj do zalozonego **plecaka**
 
-`wy <przedmiot>` - wyciagnij **przedmiot **z **plecaka**
+`wy <przedmiot>` - wyciagnij **przedmiot**mz **plecaka**
 
-`wl <przedmiot>` - wloz **przedmiot **do **plecaka**
+`wl <przedmiot>` - wloz **przedmiot** do **plecaka**
 
 `wym` - wyciagnij monety z **sakiewki**
 
