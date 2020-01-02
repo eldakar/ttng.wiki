@@ -8,7 +8,7 @@
 * NumberPad: Slash
 
 ## Lista systemowych aliasow, ktore biora pod uwage konfiguracje postaci
-* `_sugerowanywrog_` - pozwala zaatakowac wroga wedlug ponizszej kolejnosc
+* `_sugerowanywrog_` - pozwala zaatakowac wroga wedlug ponizszej kolejnosc. **Komenda uzywa ustawien postaci!**
 > wrog gildii
 
 > cel ataku
@@ -18,4 +18,18 @@
 > wrog najbardziej poraniony
 
 > przeciwnik
+
+* `_sugerowanaobrona` - zaslanna wedlug ponizszej kolejnosci. **Komenda uzywa ustawien postaci!**
+> cel obrony
+
+> najbardziej poraniony
+
+> najbardziej atakowany
+
+* `_zaznaczcel_` - atakuje wedlug ponizszej kolejnosci. **Komenda uzywa ustawien postaci!**
+> pierwszych czterech wrogow
+
+> wsparcie
+
+> cel ataku
 
