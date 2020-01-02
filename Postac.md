@@ -1,4 +1,3 @@
-# Ustawienia
 ## Zawod i gildia
 `/conf CharacterClassProfession (wks|kg|ks|sc)`
 
