@@ -36,3 +36,15 @@
 * `_expo_` - ustawia kolejnosc zabijania wedlug schematu danego expowiska
 
 > Zalazek tego modulu mozna zobaczyc pod [linkiem](https://github.com/eldakar/ttng/blob/beta/expowiska.tin)
+
+* `_quickbind_` - podstawowa komenda do interakcji ze swiatem. Niektore zastosowania:
+
+> **za prowadzacym druzyne**: Przeciskanie, wspinaczka, otulanie plaszczem, schodzenie ze statkow 
+
+> wchodzenie na statki, napelnianie lampy
+
+* `_lokacyjny_` - komendy, ktore polaczone sa z dana lokacja
+
+> napij sie do syta
+
+> zapukaj do bramy
