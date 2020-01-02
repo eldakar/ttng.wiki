@@ -33,3 +33,6 @@
 
 > cel ataku
 
+* `_expo_` - ustawia kolejnosc zabijania wedlug schematu danego expowiska
+
+> Zalazek tego modulu mozna zobaczyc pod [linkiem](https://github.com/eldakar/ttng/blob/beta/expowiska.tin)
