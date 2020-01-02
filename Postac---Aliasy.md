@@ -6,7 +6,7 @@
 ## Plecak i sakiewka
 `wy` - zajrzyj do zalozonego **plecaka**
 
-`wy <przedmiot>` - wyciagnij **przedmiot**mz **plecaka**
+`wy <przedmiot>` - wyciagnij **przedmiot** z **plecaka**
 
 `wl <przedmiot>` - wloz **przedmiot** do **plecaka**
 
