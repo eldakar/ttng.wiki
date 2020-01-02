@@ -76,4 +76,53 @@ road - droga, kolor, terrain > WYJEBAC
 graveyard - cmentarz, kolor, terrain
 ```
 
+## Poziom #2
+`/map dig <kierunek>` - tworzy pokoj w danym kierunku
+> TinTina nie interesuje, czy dany *kierunek* to kompasowa czy abstrakcyjna wartosc. Kierunki *kompasowe* da sie wyswietlic na mapce, i to jedyna roznica. 
+> Mozna spokojnie uzywac komendy tak: `/map dig karczma` co pozowli nam przenosic sie na mapie, po wpisaniu karczma.
+
+`/map del <kierunek>` - usuwa pokoj w danym kierunku
+
+`/map wyj <kierunek> <komenda>` - dodaje wyjscie specjalne w danym **kierunku**
+> Naprzykald `/map wyj e przecisnij sie przez szczeline`
+
+`/map hide <kierunek>` - ukrywa pokoj w danym kierunku
+> Jesli wszystkie polaczenia do danego pokoju/pokojow zostaja usuniete, dany sektor mapy zostaje przeniesiony na nowa *karte*. Pozwala to uniknac problemu, gdzie sektory znajdujace sie na tych samych poziomach, pokrywaja sie.
+
+`/map unhide <kierunek>` - odkrywa pokoj w danym kierunku
+
+`/map link <kierunek> <roomid>` - pozwala polaczyc, jednostronnie, z pokojem **roomid** uzywajac *kierunku*
+
+`/map linkb <kierunek> <roomid>` - pozwala polaczyc, dwustronnie, z pokojem **roomid** uzywajac *kierunku*
+
+`/map unlink <kierunek>` - rozlacza z pokojem w **kierunku**, jednostronnie
+```
+[X]---[ ] 
+```
+> W powyzszej konfiguracji, stojac na X i wykonujac komende `/map unlink e`, dostaniemy taki rezultat:
+```
+[X] <-[ ]
+```
+> Gdzie mozliwe bedzie przejscie z E na W, lecz nie z W na E
+
+`/map unlinkb <kierunek>` - rozlacza z pokojem w **kierunku**, dwustronnie
+
+`/map long <kierunek>` - BUGGED - przedluza polaczenie z pokojem w *kierunku*
+```
+[X]---[ ]
+```
+> Po wykonaniu `/map long e` otrzymamy:
+```
+[X]---------[ ]
+```
+`/map short <kierunek>` - BUGGED - odwrotnosc `/map long`
+
+`/map void` - ustawia dany pokoj jako pusty/pominiety
+```
+[ ]---[X]---[ ]
+```
+> Stojac na X, wykonujac komende `/map void` otrzymamy taki rezultat:
+```
+[ ]---------[ ]
+```
 
