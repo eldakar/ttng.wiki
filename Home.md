@@ -12,3 +12,4 @@ Welcome to the ttng wiki!
 * [Walka](https://github.com/eldakar/ttng/wiki/Walka---Aliasy)
 * [Baza Postaci](https://github.com/eldakar/ttng/wiki/Baza---Aliasy)
 * [Mapa](https://github.com/eldakar/ttng/wiki/Mapa---Aliasy)
+* [Ziola](https://github.com/eldakar/ttng/wiki/Ziola---Aliasy)
