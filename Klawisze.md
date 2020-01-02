@@ -54,7 +54,8 @@
 
 Kody klawiszy znajduja sie ponizej. Alias to dowolny alias w grze, lub alias systemowy.
 
-```MacF1
+```
+MacF1
 MacF2
 MacF3
 MacF4
