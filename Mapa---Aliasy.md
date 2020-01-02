@@ -9,9 +9,10 @@ Poziom ten jest podstawowym poziomem do prawidlowego funkcjonowania mapy. Cumowa
 
 ### Discover
 `/disc` - komenda wykonuje dla nas pare waznych czynnosci
-> Dodaje GMCP, short i dostepne wyjscia danej lokacji do mapy - umozliwiajac wyszukiwarce lokacji znalezienie naszej pozycji
-> Probuje okreslic, na jakim typie lokacji sie znajdujemy, ustawiajac odpowiednio `/mark` - opisany nizej.
-> Sprawdza, czy brakuje nam jakis wyjsc
+> * Dodaje GMCP, short i dostepne wyjscia danej lokacji do mapy - umozliwiajac wyszukiwarce lokacji znalezienie naszej pozycji
+> * Probuje okreslic, na jakim typie lokacji sie znajdujemy, ustawiajac odpowiednio `/mark` - opisany nizej.
+> * Sprawdza, czy brakuje nam jakis wyjsc
+
 **UWAGA!! Zanim uzyjesz tej komendy, upewnij sie ze jestes w prawidlowym pokoju na mapie!!!**
 
 ### Pochodnie
