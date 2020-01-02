@@ -2,6 +2,6 @@ Welcome to the ttng wiki!
 
 ## Instalacja i uruchomienie
 
-## Konfiguracja
-* Postac
+## Kategorie
+* [Postac](https://github.com/eldakar/ttng/wiki/Postac)
 * Klawisze
