@@ -25,4 +25,5 @@
 `/sprzet` - ocen zalozone przedmioty
 
 `/kills` - liczy zabitych i ilosc nieznakow na odcisk
+
 `cechy` - komenda gry, uzywana do liczenie poziomu
