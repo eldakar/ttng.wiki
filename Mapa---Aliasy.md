@@ -4,7 +4,15 @@
 `/reconnect` - probuje nawiazac polaczenie z zewnetrzna mapa
 
 # Zapis 
-## Poziom 1
+## Poziom #1
+Poziom ten jest podstawowym poziomem do prawidlowego funkcjonowania mapy. Cumowanie okretow, pisanie notek i ustawianie komend na lokacjach.
+
+### Discover
+`/disc` - komenda wykonuje dla nas pare waznych czynnosci
+> Dodaje GMCP, short i dostepne wyjscia danej lokacji do mapy - umozliwiajac wyszukiwarce lokacji znalezienie naszej pozycji
+> Probuje okreslic, na jakim typie lokacji sie znajdujemy, ustawiajac odpowiednio `/mark` - opisany nizej.
+> Sprawdza, czy brakuje nam jakis wyjsc
+**UWAGA!! Zanim uzyjesz tej komendy, upewnij sie ze jestes w prawidlowym pokoju na mapie!!!**
 
 ### Pochodnie
 `/r` - koloruje aktualny pokoj na czerwono
@@ -13,7 +21,7 @@
 
 `/c` - resetuje kolorowanie `/r` i `/y` globalnie
 
-### Notatki i komendy
+### Notki i komendy lokacyjne
 `/n <string>` - dodaje notke w aktualnym pokoju. Notki wyswietlaja sie chronologicznie, w oknie mapy
 
 `/nc (F1|F2|F3) <komendy>` - odmiana komendy /event, pozwalajaca na krotkotrwale (resetuje sie po wyjsciu lub uzyciu) ustawienie klawisza funkcyjnego. Komendy te zapisuja sie globalnie.
@@ -45,5 +53,26 @@ food - karczma, kolor, **event** na siadanie/ wybieranie siedzenia
 water - fontanna, kolor, **event** na picie do syta
 vendor - sklep, kolor, terrain
 checkpoint - drogowskaz _DEPRECATED_, kolor
+bank - bank, kolor, **event** denominuj
+danger - kolor, terrain
+knowledge - wiedza, **event** TODO
+training - gp, kolor
+smith - kowal, kolor, **event** w_kuzni
+storage - skrzynie, kolor
+port - port, kolor, terrain
+herb - zielarz, kolor, **event** kup wszystkie ziola TODO
+forest - las, kolor, terrain
+field - laka, kolor, terrain
+beach - plaza, kolor, terrain
+river - rzeka, morze, kolor, terrain
+lake - jezioro, kolor, terrain
+bush - gaszcz, kolor, terrain
+swamp - bagno, kolor, terrain
+lava - u ryboludzi, kolor, terrain :)
+mountain - gory, kolor, terrain
+desert - pustynie, kolor, terrain
+road - droga, kolor, terrain > WYJEBAC
+graveyard - cmentarz, kolor, terrain
+```
 
 
