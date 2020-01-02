@@ -23,3 +23,5 @@
 `/por <miejscownik>` - porownaj cechy z osoba
 
 `/sprzet` - ocen zalozone przedmioty
+
+`cechy` - komenda gry, uzywana do liczenie poziomu
