@@ -17,11 +17,12 @@
 ## Sklep
 `pkup <przedmiot>` - **wym**, kup przedmiot, **wlm**
 
-## Oceny, cechy
+## Oceny, cechy i postepy
 `/por` - porownaj cechy z przeciwnikiem
 
 `/por <miejscownik>` - porownaj cechy z osoba
 
 `/sprzet` - ocen zalozone przedmioty
 
+`/kills` - liczy zabitych i ilosc nieznakow na odcisk
 `cechy` - komenda gry, uzywana do liczenie poziomu
