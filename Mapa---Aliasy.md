@@ -3,6 +3,8 @@
 
 `/reconnect` - probuje nawiazac polaczenie z zewnetrzna mapa
 
+`pidz` - lazik
+
 # Zapis 
 ## Poziom #1
 Poziom ten jest podstawowym poziomem do prawidlowego funkcjonowania mapy. Cumowanie okretow, pisanie notek i ustawianie komend na lokacjach.
