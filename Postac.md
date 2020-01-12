@@ -32,6 +32,9 @@
 * 1 - ukrywa miss, parry, dodge
 * 2 - ukrywa hit, magic (zostawia tylko zawodowe ciosy)
 
+`/conf RaidBarMode auto|manual`
+* auto - wysokosc paska dolnego zmienia sie, w zaleznosci od ilosci osob na lokacji
+
 ## Zbieranie
 `/conf LootManagerLoot <lista przedmiotow po przecinku` - lista rzeczy, ktore bedziemy zbierac np: kamienie,klucze,monety
 
