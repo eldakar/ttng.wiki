@@ -5,3 +5,16 @@ Welcome to the ttng wiki!
 
 ## Aliasy
 [Postac](https://github.com/eldakar/ttng/wiki/Postac---Aliasy) | [Walka](https://github.com/eldakar/ttng/wiki/Walka---Aliasy) | [Baza Postaci](https://github.com/eldakar/ttng/wiki/Baza---Aliasy) | [Mapa](https://github.com/eldakar/ttng/wiki/Mapa---Aliasy) | [Ziola](https://github.com/eldakar/ttng/wiki/Ziola---Aliasy)
+
+## Co sie dzieje?
+
+`#### 24-01-20`
+
+`* walka fanatyka z pierwszej osoby`
+
+`* walka sihillem z pierwszej osoby`
+
+* magiczny efekt - (jakiego) miecza https://github.com/eldakar/ttng/issues/120
+* quickbind - wstawanie od stolu https://github.com/eldakar/ttng/issues/118
+* transport - Tratwa przybija do brzegu https://github.com/eldakar/ttng/issues/117
+
