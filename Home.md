@@ -8,13 +8,11 @@ Welcome to the ttng wiki!
 
 ## Co sie dzieje?
 
-`#### 24-01-20`
-
-`* walka fanatyka z pierwszej osoby`
-
-`* walka sihillem z pierwszej osoby`
-
+#### 24-01-20
+* walka fanatyka z pierwszej osoby
+* walka sihillem z pierwszej osoby
 * magiczny efekt - (jakiego) miecza https://github.com/eldakar/ttng/issues/120
-* quickbind - wstawanie od stolu https://github.com/eldakar/ttng/issues/118
-* transport - Tratwa przybija do brzegu https://github.com/eldakar/ttng/issues/117
+* quickbind - `wstawanie od stolu` https://github.com/eldakar/ttng/issues/118
+* transport - `Tratwa przybija do brzegu.` https://github.com/eldakar/ttng/issues/117
+* map undo - `Przeciez sarkofag jest zamkniety` https://github.com/eldakar/ttng/issues/112
 
