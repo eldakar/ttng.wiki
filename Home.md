@@ -14,5 +14,7 @@ Welcome to the ttng wiki!
 * magiczny efekt - (jakiego) miecza https://github.com/eldakar/ttng/issues/120
 * quickbind - `wstawanie od stolu` https://github.com/eldakar/ttng/issues/118
 * transport - `Tratwa przybija do brzegu.` https://github.com/eldakar/ttng/issues/117
+* transport - `Buzar przybija do brzegu.` https://github.com/eldakar/ttng/issues/123
 * map undo - `Przeciez sarkofag jest zamkniety` https://github.com/eldakar/ttng/issues/112
+* **OPCJA** `/conf gildie widoczne` lub `niewidoczne` - czy wyswietlac skroty gildii za imionami. Wymaga restartu.
 
