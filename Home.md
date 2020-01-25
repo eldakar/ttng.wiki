@@ -17,4 +17,6 @@ Welcome to the ttng wiki!
 * transport - `Buzar przybija do brzegu.` https://github.com/eldakar/ttng/issues/123
 * map undo - `Przeciez sarkofag jest zamkniety` https://github.com/eldakar/ttng/issues/112
 * **OPCJA** `/conf gildie widoczne` lub `niewidoczne` - czy wyswietlac skroty gildii za imionami. Wymaga restartu.
-
+* kolorowanie zywotnosci magikow
+* kolorowanie dzialania magikow
+* zalazek kolorowania przedmiotow lepszej jakosci - takich jak kluczodajki
