@@ -8,6 +8,8 @@
 
 `/conf RaidTableGuildFriends lista gildii`
 
+`/conf gildie widoczne|niewidoczne` - czy podpisywac imiona skrotem gildii
+
 Lista gildii to ciag skrotow, wpisanych bez spacji i po przecinku, moze przyjac nastepujace wartosci:
 ```
 kg
