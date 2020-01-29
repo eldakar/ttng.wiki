@@ -17,6 +17,7 @@ Welcome to the ttng wiki!
 * dodane opisywanie przedmiotow lepszej jakosci, jak miecze itp
 * poprawione wyswietlanie kamieni
 * zmiana struktury kodu contentu dla podswietlen i bindow
+* dodane kolororowanie wiedzy
 
 #### 24-01-20
 * walka fanatyka z pierwszej osoby
