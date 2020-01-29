@@ -20,4 +20,4 @@ Przedmioty znajduja sie w katalogu [Hihglights/Data](https://github.com/eldakar/
 
 > %w na koncu obcietego slowa oznacza, ze chcemy podmieniac dane wyrazenie z odmiana. Nalezy uciac tyle liter, ile moze sie zmienic w odmianie danego slowa. Niezaleznie od ilosci liter, umieszczamy tylko jeden raz %w.
 
-6. W dolnej czesci ekranu wciskamy przycisk COMMIT
+6. W dolnej czesci ekranu wciskamy przycisk **Commit changes**
