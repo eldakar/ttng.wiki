@@ -8,6 +8,13 @@ Welcome to the ttng wiki!
 
 ## Co sie dzieje?
 
+#### 29-01-20
+* dodana komenda `szczaw3`, uzupelnione ziola w paru przypadkach
+* dodane opisywanie dzialania magikow
+* dodane opisywanie przedmiotow lepszej jakosci, jak miecze itp
+* poprawione wyswietlanie kamieni
+* zmiana struktury kodu contentu dla podswietlen i bindow
+
 #### 24-01-20
 * walka fanatyka z pierwszej osoby
 * walka sihillem z pierwszej osoby
