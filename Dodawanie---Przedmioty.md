@@ -5,4 +5,6 @@ Przedmioty znajduja sie w katalogu [Hihglights/Data](https://github.com/eldakar/
 
 > Podzielone one sa na kategorie (prosze sie trzymac danej kategori!!).
 
-1. Zauzmy, ze chcemy dodac przedmiot 
+## Przyklad
+
+1. Chcemy dodac przedmiot `szmaragdowozlota smocza karacena` jako dobrej jakosci, z opisem "Ran Armagh"
