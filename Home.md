@@ -7,7 +7,7 @@ Welcome to the ttng wiki!
 [Postac](https://github.com/eldakar/ttng/wiki/Postac---Aliasy) | [Walka](https://github.com/eldakar/ttng/wiki/Walka---Aliasy) | [Baza Postaci](https://github.com/eldakar/ttng/wiki/Baza---Aliasy) | [Mapa](https://github.com/eldakar/ttng/wiki/Mapa---Aliasy) | [Ziola](https://github.com/eldakar/ttng/wiki/Ziola---Aliasy)
 
 ## Dodawanie danych
-[Przedmioty](https://github.com/eldakar/ttng/wiki/Dodawanie---Przedmioty)
+[Przedmioty](https://github.com/eldakar/ttng/wiki/Dodawanie---Przedmiotow)
 
 ## Co sie dzieje?
 
