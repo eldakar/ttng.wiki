@@ -1,21 +1,21 @@
 ## Zawod i gildia
-`/conf CharacterClassProfession (wks|kg|ks|sc)`
+`/conf zawod (wks|kg|ks|sc)`
 
-`/conf CharacterClassGuild (wks|kg|ks|sc)`
+`/conf gildia (wks|kg|ks|sc)`
 
 ## Ekwipunek
-`/conf EquipmentScabbardOne nazwa_pierwszej_pochwy`
+`/conf pochwa nazwa_pierwszej_pochwy`
 
-`/conf EquipmentScabbardTwo nazwa_drugiej_pochwy`
+`/conf pochwa2 nazwa_drugiej_pochwy`
 
-`/conf EquipmentBackpack nazwa_zalozonego_pojemnika`
+`/conf plecak nazwa_zalozonego_pojemnika`
 
-`/conf EquipmentGoldContainer nazwa_noszonej_sakiewki LUB plecak, aby uzyc tego samego pojemnika co Backpack`
+`/conf sakiewka nazwa_noszonej_sakiewki LUB plecak, aby uzyc tego samego pojemnika co Backpack`
 
 ## Walka
-`/conf CombatMacrosConfigAttackCommand komenda_zabij`
+`/conf atakkomenda komenda_zabij`
 
-`/conf CombatMacrosConfigAttackFlags zestaw_ustawien` - przyjmuje jedna lub wiecej z ponizszych wartosci
+`/conf atakflagi zestaw_ustawien` - przyjmuje jedna lub wiecej z ponizszych wartosci
 * z - zabij
 * w - wskaz
 * r - rozkaz
@@ -23,7 +23,7 @@
 * u - drwskaz (plyta druchii)
 * k - ksznienawidz (korsarz)
 
-`/conf CombatMacrosConfigShieldDown opcja`
+`/conf zdejmowanie opcja`
 * auto - po kazdej probie zasloniecia (uzywajac macr lub aliasow), wykonuje sie komenda `przestan zaslaniac`
 * off - nic sie nie dzieje
 
@@ -36,9 +36,9 @@
 * auto - wysokosc paska dolnego zmienia sie, w zaleznosci od ilosci osob na lokacji
 
 ## Zbieranie
-`/conf LootManagerLoot <lista przedmiotow po przecinku` - lista rzeczy, ktore bedziemy zbierac np: kamienie,klucze,monety
+`/conf zbieranie <lista przedmiotow po przecinku` - lista rzeczy, ktore bedziemy zbierac np: kamienie,klucze,monety
 
 ## Klient
-`/conf LogManagerLogging (yes|no)` - loguje sesje do katalogu `bundles/ConfigManager/Profiles/Logs/`
+`/conf logowanie (wlaczone|wylaczone)` - loguje sesje do katalogu `bundles/ConfigManager/Profiles/Logs/`
 
-`/conf TTConfigCommandEcho (on|off)` - wyswietla komendy wyslane do arki
+`/conf echokomend (wlaczone|wylaczone)` - wyswietla komendy wyslane do arki
