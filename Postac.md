@@ -46,3 +46,8 @@
 `/conf logowanie (wlaczone|wylaczone)` - loguje sesje do katalogu `bundles/ConfigManager/Profiles/Logs/`
 
 `/conf echokomend (wlaczone|wylaczone)` - wyswietla komendy wyslane do arki
+
+## Inne
+`/conf rozmowa opcja`
+* widoczna - komunikaty rozmow widoczne w oknie glownym i panelu gornym
+* niewidoczna - komunikaty rozmow widoczne tylko w panelu gornym
