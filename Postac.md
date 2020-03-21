@@ -13,6 +13,10 @@
 `/conf sakiewka nazwa_noszonej_sakiewki LUB plecak, aby uzyc tego samego pojemnika co Backpack`
 
 ## Walka
+`/conf walkarpg opcja`
+* widoczna - walka wyswietlana jest w glownym oknie i w panelu gornym
+* niewidoczna - walka wyswietlana jest tylko w panelu gornym
+
 `/conf atakkomenda komenda_zabij`
 
 `/conf atakflagi zestaw_ustawien` - przyjmuje jedna lub wiecej z ponizszych wartosci
