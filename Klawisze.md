@@ -2,6 +2,7 @@
 * F[1-12]
 * Nawiasy kwadratowe [ ]
 * Tylda
+* Tab
 * NumberPad: Delete
 * NumberPad: Plus
 * NumberPad: Asterix
@@ -50,28 +51,5 @@
 > zapukaj do bramy
 
 ## Konfiguracja w grze
-`/conf <kod_klawisza> <alias>`
-
-Kody klawiszy znajduja sie ponizej. Alias to dowolny alias w grze, lub alias systemowy.
-
-```
-MacF1
-MacF2
-MacF3
-MacF4
-MacF5
-MacF6
-MacF7
-MacF8
-MacF9
-MacF10
-MacF11
-MacF12
-MacNawiasLewy
-MacNawiasPrawy
-MacTylda
-MacNumDEL
-MacNumPLUS
-MacNumASTERIX
-MacNumSLASH
-```
+`/macro <kod_klawisza> <alias>`
+`/macro` - oddaje liste dostepnych klawiszy
