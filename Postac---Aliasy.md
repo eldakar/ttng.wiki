@@ -30,3 +30,5 @@
 
 ## Inne
 `/ql <string>` - wybierz dana rzecz z pierwszych szesciu cial
+
+`/zme` - raportuje zmeczenie prowadzacemu
