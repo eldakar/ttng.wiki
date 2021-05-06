@@ -1,3 +1,8 @@
+## Android - wklej ponizszy tekst do termuxa
+```
+bash <(wget -qO- https://raw.githubusercontent.com/eldakar/ttng/beta/mob.sh)
+```
+
 ## Instalacja
 ```
 git clone https://github.com/eldakar/ttng.git
@@ -8,7 +13,7 @@ git checkout beta
 ## Uruchomienie
 ```
 cd ttng
-./ttmux
+tt++ m.tin
 ```
 
 ## Postawienie wlasnego serwera do edycji mapy i statkow
