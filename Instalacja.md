@@ -2,14 +2,12 @@
 ```
 bash <(wget -qO- https://raw.githubusercontent.com/eldakar/ttng/beta/mob.sh)
 ```
-
-## Instalacja
+## Cygwin/ Linux
 ```
 git clone https://github.com/eldakar/ttng.git
 cd ttng
 git checkout beta
 ```
-
 ## Uruchomienie
 ```
 cd ttng
