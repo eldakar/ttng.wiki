@@ -13,6 +13,10 @@ git checkout beta
 cd ttng
 tt++ m.tin
 ```
+## Pierwsze uruchomienie na androidzie, po zalogowaniu - uruchamia numeryka
+```
+#read mobile/bindy.tin
+```
 
 ## Postawienie wlasnego serwera do edycji mapy i statkow
 ```
